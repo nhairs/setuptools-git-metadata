@@ -4,6 +4,7 @@
 [![PyPI - Status](https://img.shields.io/pypi/status/setuptools-git-metadata)](https://pypi.python.org/pypi/setuptools-git-metadata/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/setuptools-git-metadata.svg)](https://github.com/nhairs/setuptools-git-metadata)
 [![License](https://img.shields.io/github/license/nhairs/setuptools-git-metadata.svg)](https://github.com/nhairs/setuptools-git-metadata)
+![Build Status](https://github.com/nhairs/setuptools-git-metadata/actions/workflows/test-suite.yml/badge.svg)
 
 `setuptools-git-metadata` collects and stores metadata from your git repository during package build.
 
@@ -127,7 +128,7 @@ For issues and pull requests you should append a disclosure similar to the follo
 ```md
 ## AI Disclosure
 
-This <issue,pull-request> was created using: <list of tools and models e.g. 'Hermes, OpenAI models, Calude models, and Deepseek models.>.
+This <issue,pull-request> was created using: <list of tools and models e.g. 'Hermes, OpenAI models, Calude models, and Deepseek models.'>.
 ```
 
 **Violations**: Low quality submissions may be closed without discussion. Repeat offenders will be blocked from the project.
