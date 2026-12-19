@@ -70,6 +70,12 @@ print(BUILD_INFO.BUILD_GIT_HASH)
 
 Without generated metadata, string fields use `__metadata_missing__` and source/build timestamps are zero. Nullable fields, including unavailable branch and dirty state, remain `None`. This includes editable installs from a development checkout.
 
+### Build identity in long-running processes
+
+The generated `_version` module reads the installed `_git_metadata.json` when the process first imports the module. If you upgrade a wheel in place before that first import, `BUILD_INFO` can identify the new wheel while the process still runs code loaded from the old wheel. Each call to `GitMetadata.from_package("example")` reads the installed file again.
+
+For logs and diagnostics, import `BUILD_INFO` at application startup and reuse that object throughout the process. When upgrading a daemon in place, stop it before replacing the installed files and restart it after the upgrade.
+
 ### Available metadata
 
 | Runtime fields | Meaning |
